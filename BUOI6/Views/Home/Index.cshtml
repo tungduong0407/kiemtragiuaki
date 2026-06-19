@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="hero-panel">
+    <div class="hero-copy">
+        <span class="eyebrow">ASP.NET MVC</span>
+        <h1>Chào mừng đến Website Quản Lý Sách</h1>
+        <p>Ứng dụng CRUD với Layout, Razor View Engine và SQL Server.</p>
+        <div class="hero-actions">
+            <a asp-controller="Book" asp-action="Index" class="btn btn-primary btn-lg">Xem danh sách sách</a>
+            <a asp-controller="Dish_BIT242338" asp-action="Index" class="btn btn-outline-primary btn-lg">Dishes BIT242338</a>
+        </div>
+    </div>
+</div>
+
+<div class="feature-grid">
+    <div class="feature-card">
+        <h2>Books</h2>
+        <p>Quản lý danh sách sách, thêm, sửa, xem chi tiết và xóa dữ liệu.</p>
+        <a asp-controller="Book" asp-action="Index">Mở danh sách</a>
+    </div>
+    <div class="feature-card">
+        <h2>Dishes BIT242338</h2>
+        <p>Quản lý món ăn theo mã BIT242338 với danh mục và hình ảnh.</p>
+        <a asp-controller="Dish_BIT242338" asp-action="Index">Mở món ăn</a>
+    </div>
+    <div class="feature-card">
+        <h2>Categories</h2>
+        <p>Quản lý danh mục món ăn dùng cho chức năng Dish.</p>
+        <a asp-controller="DishCategory_BIT242338" asp-action="Index">Mở danh mục</a>
+    </div>
+</div>

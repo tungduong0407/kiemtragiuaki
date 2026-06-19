@@ -1,0 +1,37 @@
+﻿@model DishCategory_BIT242338
+@{
+    ViewData["Title"] = "Delete Category";
+}
+
+<h2 class="text-danger">Delete Category BIT242338</h2>
+
+@if (Model.Dishes.Any())
+{
+    <div class="alert alert-danger">
+        Cannot delete this category because @Model.Dishes.Count dish(es) are using it.
+    </div>
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Id</dt>
+    <dd class="col-sm-9">@Model.Id</dd>
+
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+</dl>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    @if (Model.Dishes.Any())
+    {
+        <button type="submit" class="btn btn-danger" disabled>Delete</button>
+    }
+    else
+    {
+        <button type="submit" class="btn btn-danger">Delete</button>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
